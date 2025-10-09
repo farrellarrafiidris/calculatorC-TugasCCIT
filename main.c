@@ -124,8 +124,6 @@ void pembagian() {
   }
 }
 
-
-
 //Main function
 int main() {
   // Variabel
