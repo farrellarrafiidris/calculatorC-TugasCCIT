@@ -17,7 +17,7 @@ void penjumlahan() {
     //Menyimpan Input
     printf("\nPilih: ");
     scanf("%d", &pilihan);
-
+ 
     //Logic
     if(pilihan == 1) {
       printf("Masukkan dua angka: ");
